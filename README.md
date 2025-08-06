@@ -4,20 +4,20 @@ This repository contains my Week 1 assignment for SQL, focusing on basic databas
 
 ## 📚 Assignment Description
 
-We explored the fundamentals of SQL and database operations, including:
+I explored the fundamentals of SQL and database operations, including:
 
 - Creating a new database
 - Deleting an existing database
 
-All SQL queries are written and explained in the `answers.sql` file.
+All SQL queries are written in the `answers.sql` file.
 
 ---
 
 ## 🎯 Learning Objectives
 
-- Understand how to create and manage databases in SQL.
-- Learn to use `CREATE DATABASE` and `DROP DATABASE`.
-- Gain confidence writing and commenting SQL statements.
+- I understand how to create and manage databases in SQL.
+- I Learned to use `CREATE DATABASE` and `DROP DATABASE`.
+- I Gained confidence writing and commenting SQL statements.
 
 ---
 
